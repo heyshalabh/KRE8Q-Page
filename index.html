@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KRE8Q — The Creative Company</title>
+<meta name="description" content="KRE8Q is an independent creative studio building websites, digital experiences and creative solutions for businesses.">
+<link rel="icon" href="assets/icons/favicon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700&family=Sora:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+<header class="nav">
+  <a href="#top"><img class="logo" src="assets/logos/wordmark-light.webp" alt="KRE8Q" width="132" height="38"></a>
+  <button class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Main">
+    <a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a>
+    <a class="btn lime" href="#contact">Let’s talk</a>
+  </nav>
+</header>
+<main>
+<section class="hero wrap">
+  <p class="tag">Independent creative studio</p>
+  <h1><span>We make</span><span><mark>businesses</mark></span><span>hard to ignore.</span></h1>
+  <div class="hero-row">
+    <div>
+      <p class="lead">We create websites, digital experiences and creative solutions that help businesses build a stronger presence.</p>
+      <p class="actions"><a class="btn lime" href="#work">Explore our work</a><a class="btn" href="#contact">Let’s talk</a></p>
+    </div>
+    <div class="art" aria-hidden="true">
+      <div class="win"><i></i><i></i><i></i><b>Your business,<br>online.</b><em><em><em><em></em></em></em></em><em><em><em><em></em></em></em></em>
+      </div>
+     
+    </div>
+  </div>
+</section>
+<div class="strip" aria-label="Web design, digital solutions, creative thinking, business growth"><div aria-hidden="true">
+  <span>Web design • Digital solutions • Creative thinking • Business growth • </span><span>Web design • Digital solutions • Creative thinking • Business growth • </span>
+</div></div>
+
+<section class="wrap cover" aria-label="KRE8Q brand cover">
+  <div class="cover-art reveal">
+    <img class="cover-mark" src="assets/BANNER.png" alt="KRE8Q, The Creative Company">
+    
+    
+  </div>
+</section>
+
+<section id="services" class="wrap">
+  <h2>What we bring<br>to the table.</h2>
+  <div class="services">
+    <article id="web" class="reveal"><b>01</b><h3>Web</h3><p>Your home on the internet, clear and fast on every screen.</p>
+      <ul><li>Business Websites</li><li>Landing Pages</li><li>Portfolio Websites</li><li>Website Redesign</li><li>E-commerce Websites</li></ul></article>
+    <article id="digital" class="reveal hot"><b>02</b><h3>Digital</h3><p>Scan and tap tools that connect your counter to your customer’s phone.</p>
+      <ul><li>QR Digital Menus</li><li>Digital Catalogues</li><li>QR Business Cards</li><li>NFC Business Cards &amp; Smart Tags</li><li>Digital Business Solutions</li></ul></article>
+    <article id="creative" class="reveal"><b>03</b><h3>Creative</h3><p>How your business looks, talks and runs day to day.</p>
+      <ul><li>Brand Identity</li><li>UI/UX Design</li><li>Social Media Creatives</li><li>WhatsApp Business Solutions</li><li>Business Automation</li><li>Digital Management</li></ul></article>
+  </div>
+</section>
+
+<section id="work" class="wrap">
+  <h2>A little of<br>what we do.</h2>
+  <div class="projects" id="projects"></div>
+</section>
+
+<section id="about" class="band"><div class="wrap about reveal">
+  <h2>Creativity with<br>a <mark>purpose.</mark></h2>
+  <p class="lead">KRE8Q is an independent creative company focused on building meaningful digital experiences and practical solutions for modern businesses. We combine creative thinking with technology to help ideas take shape.</p>
+  <div class="bigq" aria-hidden="true">Q</div>
+</div></section>
+
+<section class="wrap">
+  <h2>Our approach.</h2>
+  <ol class="steps reveal">
+    <li><b>01</b><h3>Discover</h3>Understand the idea.</li>
+    <li><b>02</b><h3>Design</h3>Shape the experience.</li>
+    <li><b>03</b><h3>Build</h3>Bring it to life.</li>
+    <li><b>04</b><h3>Deliver</h3>Launch and support.</li>
+  </ol>
+</section>
+
+<section id="contact" class="wrap contact">
+  <div><h2>Let’s build<br>something <mark>great.</mark></h2><p class="lead">Tell us about your business and what you need.</p></div>
+  <form id="form" method="post">
+    <label>Name<input name="name" required autocomplete="name"></label>
+    <label>Business name (optional)<input name="business" autocomplete="organization"></label>
+    <label>Email<input type="email" name="email" required autocomplete="email"></label>
+    <label>Phone / WhatsApp<input type="tel" name="phone" required autocomplete="tel" pattern="[0-9+()\- ]{7,20}"></label>
+    <label class="full">Service you’re interested in<select name="service" required><option value="">Choose a service</option></select></label>
+    <label class="full">Project details<textarea name="message" rows="5" required minlength="10"></textarea></label>
+    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="trap" aria-hidden="true">
+    <button class="btn lime full">Send enquiry</button>
+    <p class="status full" role="status"></p>
+  </form>
+</section>
+</main>
+<footer class="wrap">
+  <div><img class="logo" src="assets/logos/wordmark-light.webp" alt="KRE8Q" width="132" height="38"><p>The Creative Company</p></div>
+ 
+  <nav aria-label="Services"></nav>
+  <ul class="links" data-contacts></ul>
+  <p class="copy">© 2026 KRE8Q.CO<br>The Creative Company. All rights reserved.</p>
+  <a class="btn" href="#top">Back to top</a>
+</footer>
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
